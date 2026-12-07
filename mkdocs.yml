@@ -1,14 +1,14 @@
 #[Info]
 site_name: Weary-文史哲 #your site name 显示在左上角
-site_url: https://juanniaoxx.github.io/
+site_url: https://juanniaoxx-books.github.io/Chinese-Book/
 site_description: Content and ambitious, gentle yet firm.
 site_author: Weary Bird # your name
 #[UI]
 theme:
   name: material
   custom_dir: docs/overrides #覆写路径
-  logo: /images/favicon.png
-  favicon: /images/favicon.png
+  logo: images/favicon.png
+  favicon: images/favicon.png
 
   palette:
     - media: "(prefers-color-scheme)"

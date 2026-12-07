@@ -3,7 +3,7 @@
 基于 [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) 的个人读书笔记站点，
 由 GitHub Actions 自动构建并发布到 GitHub Pages。
 
-- 在线站点：<https://juanniaoxx.github.io/>
+- 在线站点：<https://juanniaoxx-books.github.io/Chinese-Book/>
 - 内容目录：[docs/](docs/)
 - 站点配置：[mkdocs.yml](mkdocs.yml)
 - 依赖清单：[requirements.txt](requirements.txt)
@@ -24,8 +24,7 @@
 │   ├── javascripts/             # 交互脚本与阅读数据（原文数据/、阅读记录/）
 │   ├── stylesheets/             # 模块化样式，入口为 extra.css
 │   ├── tag.md                   # 标签总览页
-│   ├── 备注.md                  # 凡例
-│   └── CNAME                    # 自定义域名
+│   └── 备注.md                  # 凡例
 ├── scripts/                     # 内容生成辅助脚本（不参与站点构建）
 ├── .github/workflows/           # CI：构建 + 部署
 ├── mkdocs.yml                   # 站点与导航配置
@@ -40,12 +39,14 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 
-mkdocs serve            # 打开 http://127.0.0.1:8000
+mkdocs serve            # 打开 http://127.0.0.1:8000/Chinese-Book/
 mkdocs build --strict   # 仅构建并校验失效链接，输出到 site/
 ```
 
 修改 `docs/` 下的 Markdown 或 `docs/stylesheets`、`docs/javascripts` 后，
 `mkdocs serve` 会自动热重载。
+
+> 站点是项目页（`/Chinese-Book/` 子路径），`mkdocs serve` 也会挂载在该子路径下。
 
 ## 发布流程
 
@@ -57,12 +58,23 @@ mkdocs build --strict   # 仅构建并校验失效链接，输出到 site/
      `actions/deploy-pages` 发布到 GitHub Pages；
 3. 部署完成后，在 Actions 运行记录或仓库右侧的 Pages 链接即可访问。
 
+首次部署前需要做两件事（只需一次）：
+
+1. **仓库设为 Public**。GitHub Pages 对私有仓库需要 GitHub Pro / Team / Enterprise；
+   免费组织下的私有仓库无法启用 Pages。
+2. **启用 Pages 并选择 Actions**：仓库 **Settings → Pages →
+   Build and deployment → Source** 选择 **GitHub Actions**（不要选 Deploy from a branch）。
+
+如果工作流在 `Configure Pages` 步骤报
+`Get Pages site failed ... Not Found`，就是上面两步还没完成；完成后重新运行失败的
+工作流即可。
+
 补充说明：
 
 - 提交 Pull Request 时只运行构建校验，不会发布。
 - 也可以手动触发：仓库 **Actions → Build and Deploy → Run workflow**。
-- 仓库 **Settings → Pages → Build and deployment** 的 Source 需为
-  **GitHub Actions**。自定义域名在 Pages 设置中配置。
+- 站点地址是项目页 `https://juanniaoxx-books.github.io/Chinese-Book/`；
+  如以后要绑定自定义域名，在 Pages 设置中配置，并同步修改 `site_url`。
 - 旧的 `gh-pages` 分支是历史部署方式的遗留产物，当前工作流不再使用，
   可以按需删除；本地也不再需要执行 `mkdocs gh-deploy`。
 

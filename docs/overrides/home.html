@@ -7,9 +7,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>文史哲 · 书韵流光</title>
   <!-- 添加浏览器图标 -->
-  <link rel="icon" type="image/x-icon" href="/images/favicon.png">
-  <link rel="shortcut icon" href="/images/favicon.png">
-  <link rel="apple-touch-icon" href="/images/favicon.png">
+  <link rel="icon" type="image/x-icon" href="images/favicon.png">
+  <link rel="shortcut icon" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
   <!-- 引入Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- 引入Font Awesome图标 -->
@@ -406,7 +406,7 @@
 
   <!-- 开屏界面 中国画意境 -->
   <div class="splash-screen" id="splashScreen">
-    <img src="/images/开屏1.png" alt="书卷意境" class="splash-bg" id="splashBg">
+    <img src="images/开屏1.png" alt="书卷意境" class="splash-bg" id="splashBg">
     <div class="splash-overlay absolute inset-0"></div>
     <div class="splash-content absolute bottom-[18%] left-0 right-0 text-center text-white">
       <div class="splash-title font-serif text-6xl md:text-7xl tracking-wider drop-shadow-lg">Weary Bird</div>
@@ -613,47 +613,47 @@
       })();
     // 丰富数据 + 新添哲学类书籍示例
     const booksData = [
-      { cate: "Six Confucian Classics", title: "春秋", author: "孔子", desc: "编年史 · 孔子", intro: "微言大义，乱臣贼子惧。一部鲁国史，藏万世褒贬。", rating: 5, votes: 12, link: "", soon: true, img: "/images/春秋.png" },
-      { cate: "history_24", title: "史记", author: "司马迁", desc: "二十四史 · 司马迁", intro: "史家之绝唱，无韵之离骚。究天人之际，通古今之变。", rating: 5, votes: 28, link: "/1-史记/0-史记", img: "/images/史记.png" },
-      { cate: "history_24", title: "汉书", author: "班固", desc: "二十四史 · 班固", intro: "断代为史，典章制度粲然可观，大汉雄风跃然纸上。", rating: 5, votes: 15, link: "/2-汉书/0-汉书", img: "/images/汉书.png" },
-      { cate: "history_24", title: "后汉书", author: "范晔", desc: "二十四史 · 范晔", intro: "东汉兴衰与党锢名士，笔端见烈骨忠魂。", rating: 5, votes: 11, link: "/3-后汉书/0-后汉书", img: "/images/后汉书.png" },
-      { cate: "history_24", title: "三国志", author: "陈寿", desc: "二十四史 · 陈寿", intro: "魏蜀吴风云，英雄成败，裴注更添斑斓。", rating: 5, votes: 22, link: "/4-三国志/0-三国志", img: "/images/三国志.png" },
-      { cate: "history_24", title: "晋书", author: "房玄龄", desc: "二十四史 · 房玄龄", intro: "名士风流与五胡乱华，两晋烟云飘散竹简。", rating: 5, votes: 9, link: "/5-晋书/0-晋书", img: "/images/晋书.png" },
-      { cate: "history_24", title: "宋书", author: "沈约", desc: "二十四史 · 沈约", intro: "南朝刘宋六十年，志书详赡，乱世权谋。", rating: 5, votes: 8, link: "/6-宋书/0-宋书", img: "/images/宋书.png" },
-      { cate: "history_24", title: "南齐书", author: "萧子显", desc: "二十四史 · 萧子显", intro: "齐室短命，笔触哀婉，见证寒人崛起。", rating: 4, votes: 7, link: "", soon: true, img: "/images/南齐书.png" },
-      { cate: "history_24", title: "梁书", author: "姚思廉", desc: "二十四史 · 姚思廉", intro: "梁武帝四十八年，文华盛极，侯景乱后尽成灰。", rating: 4, votes: 6, link: "", soon: true, img: "/images/梁书.png" },
-      { cate: "history_24", title: "陈书", author: "姚思廉", desc: "二十四史 · 姚思廉", intro: "南朝最后余晖，后主荒淫终归隋。", rating: 4, votes: 5, link: "", soon: true, img: "/images/陈书.png" },
-      { cate: "history_24", title: "魏书", author: "魏收", desc: "二十四史 · 魏收", intro: "拓跋鲜卑入主中原，胡汉交融的史诗。", rating: 4, votes: 7, link: "", soon: true, img: "/images/魏书.png" },
-      { cate: "history_24", title: "北齐书", author: "李百药", desc: "二十四史 · 李百药", intro: "暴君昏主与佛教炽盛，北齐廿七年荒唐又虔诚。", rating: 4, votes: 5, link: "", soon: true, img: "/images/北齐书.png" },
-      { cate: "history_24", title: "周书", author: "令狐德棻", desc: "二十四史 · 令狐德棻", intro: "关陇集团奠基，为隋唐盛世埋下伏笔。", rating: 4, votes: 6, link: "", soon: true, img: "/images/周书.png" },
-      { cate: "history_24", title: "隋书", author: "魏徵", desc: "二十四史 · 魏徵", intro: "开皇之治与大业暴政，运河悠悠鉴兴亡。", rating: 5, votes: 12, link: "", soon: true, img: "/images/隋书.png" },
-      { cate: "history_24", title: "南史", author: "李延寿", desc: "二十四史 · 李延寿", intro: "宋齐梁陈四代一编，南北朝互见，宏大叙事。", rating: 4, votes: 7, link: "", soon: true, img: "/images/南史.png" },
-      { cate: "history_24", title: "北史", author: "李延寿", desc: "二十四史 · 李延寿", intro: "北朝二百年，胡风汉制，融合新生。", rating: 4, votes: 8, link: "", soon: true, img: "/images/北史.png" },
-      { cate: "history_24", title: "旧唐书", author: "刘昫", desc: "二十四史 · 刘昫", intro: "唐朝实录，安史之乱后的追忆。", rating: 5, votes: 14, link: "", soon: true, img: "/images/旧唐书.png" },
-      { cate: "history_24", title: "新唐书", author: "欧阳修", desc: "二十四史 · 欧阳修", intro: "春秋笔法，增加藩镇、奸臣列传。", rating: 5, votes: 13, link: "", soon: true, img: "/images/新唐书.png" },
-      { cate: "history_24", title: "旧五代史", author: "薛居正", desc: "二十四史 · 薛居正", intro: "梁唐晋汉兴亡短促，武人纵横。", rating: 4, votes: 6, link: "", soon: true, img: "/images/旧五代史.png" },
-      { cate: "history_24", title: "新五代史", author: "欧阳修", desc: "二十四史 · 欧阳修", intro: "义例森严，呜呼之叹，五代乱世尽收眼底。", rating: 5, votes: 9, link: "", soon: true, img: "/images/新五代史.png" },
-      { cate: "history_24", title: "宋史", author: "脱脱", desc: "二十四史 · 脱脱", intro: "北宋南宋，文治巅峰与靖康之耻。", rating: 5, votes: 16, link: "", soon: true, img: "/images/宋史.png" },
-      { cate: "history_24", title: "辽史", author: "脱脱", desc: "二十四史 · 脱脱", intro: "契丹王朝，捺钵四时，草原帝国。", rating: 4, votes: 6, link: "", soon: true, img: "/images/辽史.png" },
-      { cate: "history_24", title: "金史", author: "脱脱", desc: "二十四史 · 脱脱", intro: "女真铁骑，猛安谋克，中州豪杰。", rating: 4, votes: 7, link: "", soon: true, img: "/images/金史.png" },
-      { cate: "history_24", title: "元史", author: "宋濂", desc: "二十四史 · 宋濂", intro: "蒙古铁蹄征服欧亚，治汉地难归化。", rating: 4, votes: 8, link: "", soon: true, img: "/images/元史.png" },
-      { cate: "history_24", title: "明史", author: "张廷玉", desc: "二十四史 · 张廷玉", intro: "天子守国门，君王死社稷，卷帙浩繁。", rating: 5, votes: 19, link: "", soon: true, img: "/images/明史.png" },
-      { cate: "chinese-classic-literature", title: "昭明文选", author: "萧统", desc: "文选 · 萧统", intro: "文章典范，辞采风流，千载文枢。", rating: 5, votes: 18, link: "/昭明文选/0-昭明文选", img: "/images/昭明文选.png" },
-      { cate: "chinese-classic-literature", title: "古文观止", author: "吴楚材", desc: "古文选集", intro: "二百余篇古文精华，入门金钥匙。", rating: 5, votes: 32, link: "/古文观止/0-古文观止", img: "/images/古文观止.png" },
-      { cate: "chinese-classic-literature", title: "唐诗三百首", author: "蘅塘退士", desc: "唐诗选集", intro: "熟读唐诗三百首，不会作诗也会吟。", rating: 5, votes: 27, link: "", soon: true, img: "/images/唐诗三百首.png" },
-      { cate: "chinese-classic-literature", title: "宋词三百首", author: "朱祖谋", desc: "宋词选集", intro: "婉约与豪放，词中见天地。", rating: 5, votes: 22, link: "/宋词/宋词三百首", img: "/images/宋词三百首.png" },
-      { "cate": "chinese-classic-philosophy", "title": "道德经", "author": "老子", "desc": "道家经典", "intro": "道法自然，无为而无不为，中国哲学最深邃的混沌之源。", "rating": 5, "votes": 40, "link": "/诸子百家/道家/道德经", "img": "/images/道德经.png" },
-      { "cate": "chinese-classic-philosophy", "title": "庄子", "author": "庄周", "desc": "道家经典", "intro": "逍遥游于天地，齐物我而梦蝶，与造化精神独往来。", "rating": 5, "votes": 38, "link": "/诸子百家/道家/庄子", "img": "/images/庄子.png" },
-      { "cate": "chinese-classic-philosophy", "title": "孟子", "author": "孟轲", "desc": "儒家经典", "intro": "养浩然正气，倡民贵君轻，虽千万人吾往矣。", "rating": 5, "votes": 36, "link": "/诸子百家/儒家/孟子", "img": "/images/孟子.png" },
-      { "cate": "chinese-classic-philosophy", "title": "墨子", "author": "墨翟", "desc": "墨家经典", "intro": "兼爱非攻，摩顶放踵以利天下，朴素的和平主义者。", "rating": 5, "votes": 30, "link": "/诸子百家/墨家/墨子", "img": "/images/墨子.png" },
-      { "cate": "chinese-classic-philosophy", "title": "韩非子", "author": "韩非", "desc": "法家经典", "intro": "法术势三者合一，冷眼观人性，刀刃上构建秩序。", "rating": 5, "votes": 32, "link": "/诸子百家/法家/韩非子", "img": "/images/韩非子.png" },
-      { cate: "miscellaneous", title: "聊斋志异", author: "蒲松龄", desc: "志怪小说", intro: "写鬼写妖高人一等，刺贪刺虐入骨三分。", rating: 5, votes: 28, link: "/聊斋志异/0-聊斋志异", img: "/images/聊斋志异.png" },
-      { cate: "miscellaneous", title: "夜航船", author: "张岱", desc: "明代小品", intro: "天下学问，唯夜航船中最难。", rating: 5, votes: 15, link: "/夜航船/0-夜航船", img: "/images/夜航船.png" },
-      { cate: "miscellaneous", title: "国史大纲", author: "钱穆", desc: "国史通论", intro: "温情与敬意，为中国历史招魂。", rating: 5, votes: 33, link: "/国史大纲/0-国史大纲", img: "/images/国史大纲.png" },
-      { cate: "miscellaneous", title: "中国历代政治得失", author: "钱穆", desc: "制度史", intro: "历代政制精要，洞悉得失兴衰。", rating: 5, votes: 26, link: "/中国历代政治得失/0-中国历代政治得失", img: "/images/中国历代政治得失.png" },
-      { cate: "marxism-leninism-mao-deng", title: "马恩选集", author: "马克思/恩格斯", desc: "马克思主义", intro: "资本论与共产党宣言，照亮人类解放道路。", rating: 5, votes: 21, link: "/马恩选集/0-说明", img: "/images/马恩选集.png" },
-      { cate: "marxism-leninism-mao-deng", title: "列宁选集", author: "列宁", desc: "列宁主义", intro: "帝国主义论，无产阶级革命新篇章。", rating: 5, votes: 18, link: "/列宁选集/0-说明", img: "/images/列宁选集.png" },
-      { cate: "marxism-leninism-mao-deng", title: "毛泽东选集", author: "毛泽东", desc: "毛泽东思想", intro: "实事求是，群众路线，独立自主。", rating: 5, votes: 42, link: "/毛选/0-毛选", img: "/images/毛选.png" },
+      { cate: "Six Confucian Classics", title: "春秋", author: "孔子", desc: "编年史 · 孔子", intro: "微言大义，乱臣贼子惧。一部鲁国史，藏万世褒贬。", rating: 5, votes: 12, link: "", soon: true, img: "images/春秋.png" },
+      { cate: "history_24", title: "史记", author: "司马迁", desc: "二十四史 · 司马迁", intro: "史家之绝唱，无韵之离骚。究天人之际，通古今之变。", rating: 5, votes: 28, link: "1-史记/0-史记", img: "images/史记.png" },
+      { cate: "history_24", title: "汉书", author: "班固", desc: "二十四史 · 班固", intro: "断代为史，典章制度粲然可观，大汉雄风跃然纸上。", rating: 5, votes: 15, link: "2-汉书/0-汉书", img: "images/汉书.png" },
+      { cate: "history_24", title: "后汉书", author: "范晔", desc: "二十四史 · 范晔", intro: "东汉兴衰与党锢名士，笔端见烈骨忠魂。", rating: 5, votes: 11, link: "3-后汉书/0-后汉书", img: "images/后汉书.png" },
+      { cate: "history_24", title: "三国志", author: "陈寿", desc: "二十四史 · 陈寿", intro: "魏蜀吴风云，英雄成败，裴注更添斑斓。", rating: 5, votes: 22, link: "4-三国志/0-三国志", img: "images/三国志.png" },
+      { cate: "history_24", title: "晋书", author: "房玄龄", desc: "二十四史 · 房玄龄", intro: "名士风流与五胡乱华，两晋烟云飘散竹简。", rating: 5, votes: 9, link: "5-晋书/0-晋书", img: "images/晋书.png" },
+      { cate: "history_24", title: "宋书", author: "沈约", desc: "二十四史 · 沈约", intro: "南朝刘宋六十年，志书详赡，乱世权谋。", rating: 5, votes: 8, link: "6-宋书/0-宋书", img: "images/宋书.png" },
+      { cate: "history_24", title: "南齐书", author: "萧子显", desc: "二十四史 · 萧子显", intro: "齐室短命，笔触哀婉，见证寒人崛起。", rating: 4, votes: 7, link: "", soon: true, img: "images/南齐书.png" },
+      { cate: "history_24", title: "梁书", author: "姚思廉", desc: "二十四史 · 姚思廉", intro: "梁武帝四十八年，文华盛极，侯景乱后尽成灰。", rating: 4, votes: 6, link: "", soon: true, img: "images/梁书.png" },
+      { cate: "history_24", title: "陈书", author: "姚思廉", desc: "二十四史 · 姚思廉", intro: "南朝最后余晖，后主荒淫终归隋。", rating: 4, votes: 5, link: "", soon: true, img: "images/陈书.png" },
+      { cate: "history_24", title: "魏书", author: "魏收", desc: "二十四史 · 魏收", intro: "拓跋鲜卑入主中原，胡汉交融的史诗。", rating: 4, votes: 7, link: "", soon: true, img: "images/魏书.png" },
+      { cate: "history_24", title: "北齐书", author: "李百药", desc: "二十四史 · 李百药", intro: "暴君昏主与佛教炽盛，北齐廿七年荒唐又虔诚。", rating: 4, votes: 5, link: "", soon: true, img: "images/北齐书.png" },
+      { cate: "history_24", title: "周书", author: "令狐德棻", desc: "二十四史 · 令狐德棻", intro: "关陇集团奠基，为隋唐盛世埋下伏笔。", rating: 4, votes: 6, link: "", soon: true, img: "images/周书.png" },
+      { cate: "history_24", title: "隋书", author: "魏徵", desc: "二十四史 · 魏徵", intro: "开皇之治与大业暴政，运河悠悠鉴兴亡。", rating: 5, votes: 12, link: "", soon: true, img: "images/隋书.png" },
+      { cate: "history_24", title: "南史", author: "李延寿", desc: "二十四史 · 李延寿", intro: "宋齐梁陈四代一编，南北朝互见，宏大叙事。", rating: 4, votes: 7, link: "", soon: true, img: "images/南史.png" },
+      { cate: "history_24", title: "北史", author: "李延寿", desc: "二十四史 · 李延寿", intro: "北朝二百年，胡风汉制，融合新生。", rating: 4, votes: 8, link: "", soon: true, img: "images/北史.png" },
+      { cate: "history_24", title: "旧唐书", author: "刘昫", desc: "二十四史 · 刘昫", intro: "唐朝实录，安史之乱后的追忆。", rating: 5, votes: 14, link: "", soon: true, img: "images/旧唐书.png" },
+      { cate: "history_24", title: "新唐书", author: "欧阳修", desc: "二十四史 · 欧阳修", intro: "春秋笔法，增加藩镇、奸臣列传。", rating: 5, votes: 13, link: "", soon: true, img: "images/新唐书.png" },
+      { cate: "history_24", title: "旧五代史", author: "薛居正", desc: "二十四史 · 薛居正", intro: "梁唐晋汉兴亡短促，武人纵横。", rating: 4, votes: 6, link: "", soon: true, img: "images/旧五代史.png" },
+      { cate: "history_24", title: "新五代史", author: "欧阳修", desc: "二十四史 · 欧阳修", intro: "义例森严，呜呼之叹，五代乱世尽收眼底。", rating: 5, votes: 9, link: "", soon: true, img: "images/新五代史.png" },
+      { cate: "history_24", title: "宋史", author: "脱脱", desc: "二十四史 · 脱脱", intro: "北宋南宋，文治巅峰与靖康之耻。", rating: 5, votes: 16, link: "", soon: true, img: "images/宋史.png" },
+      { cate: "history_24", title: "辽史", author: "脱脱", desc: "二十四史 · 脱脱", intro: "契丹王朝，捺钵四时，草原帝国。", rating: 4, votes: 6, link: "", soon: true, img: "images/辽史.png" },
+      { cate: "history_24", title: "金史", author: "脱脱", desc: "二十四史 · 脱脱", intro: "女真铁骑，猛安谋克，中州豪杰。", rating: 4, votes: 7, link: "", soon: true, img: "images/金史.png" },
+      { cate: "history_24", title: "元史", author: "宋濂", desc: "二十四史 · 宋濂", intro: "蒙古铁蹄征服欧亚，治汉地难归化。", rating: 4, votes: 8, link: "", soon: true, img: "images/元史.png" },
+      { cate: "history_24", title: "明史", author: "张廷玉", desc: "二十四史 · 张廷玉", intro: "天子守国门，君王死社稷，卷帙浩繁。", rating: 5, votes: 19, link: "", soon: true, img: "images/明史.png" },
+      { cate: "chinese-classic-literature", title: "昭明文选", author: "萧统", desc: "文选 · 萧统", intro: "文章典范，辞采风流，千载文枢。", rating: 5, votes: 18, link: "昭明文选/0-昭明文选", img: "images/昭明文选.png" },
+      { cate: "chinese-classic-literature", title: "古文观止", author: "吴楚材", desc: "古文选集", intro: "二百余篇古文精华，入门金钥匙。", rating: 5, votes: 32, link: "古文观止/0-古文观止", img: "images/古文观止.png" },
+      { cate: "chinese-classic-literature", title: "唐诗三百首", author: "蘅塘退士", desc: "唐诗选集", intro: "熟读唐诗三百首，不会作诗也会吟。", rating: 5, votes: 27, link: "", soon: true, img: "images/唐诗三百首.png" },
+      { cate: "chinese-classic-literature", title: "宋词三百首", author: "朱祖谋", desc: "宋词选集", intro: "婉约与豪放，词中见天地。", rating: 5, votes: 22, link: "宋词/宋词三百首", img: "images/宋词三百首.png" },
+      { "cate": "chinese-classic-philosophy", "title": "道德经", "author": "老子", "desc": "道家经典", "intro": "道法自然，无为而无不为，中国哲学最深邃的混沌之源。", "rating": 5, "votes": 40, "link": "诸子百家/道家/道德经", "img": "images/道德经.png" },
+      { "cate": "chinese-classic-philosophy", "title": "庄子", "author": "庄周", "desc": "道家经典", "intro": "逍遥游于天地，齐物我而梦蝶，与造化精神独往来。", "rating": 5, "votes": 38, "link": "诸子百家/道家/庄子", "img": "images/庄子.png" },
+      { "cate": "chinese-classic-philosophy", "title": "孟子", "author": "孟轲", "desc": "儒家经典", "intro": "养浩然正气，倡民贵君轻，虽千万人吾往矣。", "rating": 5, "votes": 36, "link": "诸子百家/儒家/孟子", "img": "images/孟子.png" },
+      { "cate": "chinese-classic-philosophy", "title": "墨子", "author": "墨翟", "desc": "墨家经典", "intro": "兼爱非攻，摩顶放踵以利天下，朴素的和平主义者。", "rating": 5, "votes": 30, "link": "诸子百家/墨家/墨子", "img": "images/墨子.png" },
+      { "cate": "chinese-classic-philosophy", "title": "韩非子", "author": "韩非", "desc": "法家经典", "intro": "法术势三者合一，冷眼观人性，刀刃上构建秩序。", "rating": 5, "votes": 32, "link": "诸子百家/法家/韩非子", "img": "images/韩非子.png" },
+      { cate: "miscellaneous", title: "聊斋志异", author: "蒲松龄", desc: "志怪小说", intro: "写鬼写妖高人一等，刺贪刺虐入骨三分。", rating: 5, votes: 28, link: "聊斋志异/0-聊斋志异", img: "images/聊斋志异.png" },
+      { cate: "miscellaneous", title: "夜航船", author: "张岱", desc: "明代小品", intro: "天下学问，唯夜航船中最难。", rating: 5, votes: 15, link: "夜航船/0-夜航船", img: "images/夜航船.png" },
+      { cate: "miscellaneous", title: "国史大纲", author: "钱穆", desc: "国史通论", intro: "温情与敬意，为中国历史招魂。", rating: 5, votes: 33, link: "国史大纲/0-国史大纲", img: "images/国史大纲.png" },
+      { cate: "miscellaneous", title: "中国历代政治得失", author: "钱穆", desc: "制度史", intro: "历代政制精要，洞悉得失兴衰。", rating: 5, votes: 26, link: "中国历代政治得失/0-中国历代政治得失", img: "images/中国历代政治得失.png" },
+      { cate: "marxism-leninism-mao-deng", title: "马恩选集", author: "马克思/恩格斯", desc: "马克思主义", intro: "资本论与共产党宣言，照亮人类解放道路。", rating: 5, votes: 21, link: "马恩选集/0-说明", img: "images/马恩选集.png" },
+      { cate: "marxism-leninism-mao-deng", title: "列宁选集", author: "列宁", desc: "列宁主义", intro: "帝国主义论，无产阶级革命新篇章。", rating: 5, votes: 18, link: "列宁选集/0-说明", img: "images/列宁选集.png" },
+      { cate: "marxism-leninism-mao-deng", title: "毛泽东选集", author: "毛泽东", desc: "毛泽东思想", intro: "实事求是，群众路线，独立自主。", rating: 5, votes: 42, link: "毛选/0-毛选", img: "images/毛选.png" },
     ];
 
     // 经典金句库（丰富随机展示）
@@ -738,7 +738,7 @@
     const splash = document.getElementById('splashScreen');
     const main = document.getElementById('mainContent');
     const splashBg = document.getElementById('splashBg');
-    const bgPool = ['/images/开屏1.png', '/images/开屏2.png', '/images/开屏3.png', '/images/开屏4.png'];
+    const bgPool = ['images/开屏1.png', 'images/开屏2.png', 'images/开屏3.png', 'images/开屏4.png'];
     splashBg.src = bgPool[Math.floor(Math.random() * bgPool.length)];
 
     function enterMain() {
@@ -847,18 +847,7 @@
     const READING_KEY = 'weary_current_reading';
     const POSITION_KEY = 'weary_float_position';
 
-    // 保存/读取记录
-    function saveCurrentReading() {
-      const title = document.querySelector('h1')?.innerText || document.title;
-      const path = window.location.pathname;
-      if (path !== '/' && !path.includes('/index.html')) {
-        localStorage.setItem(READING_KEY, JSON.stringify({
-          title: title, path: path, timestamp: Date.now(),
-          expire: Date.now() + 7 * 24 * 60 * 60 * 1000
-        }));
-      }
-    }
-
+    // 读取记录（首页本身不写入“正在阅读”）
     function getCurrentReading() {
       try {
         const data = localStorage.getItem(READING_KEY);
@@ -1068,14 +1057,9 @@
         saveFloatPosition(newRect.left, newRect.top);
       }
     });
-
-    // 文章页面自动保存
-    if (window.location.pathname !== '/' && !window.location.pathname.includes('/index.html')) {
-      setTimeout(saveCurrentReading, 500);
-    }
   </script>
   <!-- 悬浮读报卡片（更精致） -->
-  <a href="/人民日报/人民日报.html" id="readingFloatBtn"
+  <a href="人民日报/人民日报.html" id="readingFloatBtn"
     class="fixed bottom-6 right-6 z-50 flex items-center gap-3 bg-white/95 backdrop-blur-md rounded-2xl px-4 py-3 shadow-lg border border-gold/30 transition-all duration-300 hover:shadow-xl hover:scale-105 group"
     style="box-shadow: 0 8px 20px rgba(0,0,0,0.1);">
     <div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">

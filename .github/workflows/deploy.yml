@@ -53,6 +53,7 @@ jobs:
         run: mkdocs build --strict
 
       - name: Configure Pages
+        # 首次运行前必须在仓库 Settings → Pages 把 Source 设为 GitHub Actions
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
 

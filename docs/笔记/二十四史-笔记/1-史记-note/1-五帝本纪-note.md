@@ -25,7 +25,7 @@ hide:
 </div>
 
 <!-- 绝对路径引入 -->
-<script src="/javascripts/原文数据/史记/1.js"></script>
+<script src="../../../../javascripts/原文数据/史记/1.js"></script>
 
 <script>
 window.ancientBookData = window.wudibenjiData;

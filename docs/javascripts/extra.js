@@ -145,6 +145,8 @@ const READING_KEY = 'weary_current_reading';
 
 // 保存当前正在阅读的文章
 function saveCurrentReading() {
+  // 首页（书库主页）不算“正在阅读”
+  if (document.getElementById('bookContainer')) return;
   const title = document.querySelector('h1')?.innerText || document.title;
   const path = window.location.pathname;
   
