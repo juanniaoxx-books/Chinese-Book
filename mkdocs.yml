@@ -51,7 +51,7 @@ theme:
   language: zh # 一些提示性的文字会变成中文
   icon:
     logo: logo
-# [Navigtion]
+# [Navigation]
 nav:
   - 🔖 芸签: tag.md
   - 📖 凡例: 备注.md
@@ -104,7 +104,12 @@ markdown_extensions:
   # 运行在HTML内嵌套markdown语法
   # <div markdown="1"> </div>
   - md_in_html
-  # - meta # 支持Markdown文件上方自定义标题标签等
+  # 中文标题锚点：默认 slugify 会把中文吞掉（变成 _1、_2），
+  # 改用 pymdownx 的 Unicode slugify，才能生成 #陈寿传 这类可读锚点。
+  - toc:
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
   - pymdownx.caret # 支持插入符(^)格式
   - pymdownx.betterem # 增强强调语法
   - pymdownx.critic #支持批判性标记 (增删改注释)
@@ -126,8 +131,6 @@ markdown_extensions:
   - pymdownx.arithmatex: # latex支持
       generic: true
       smart_dollar: false
-  # - toc:
-  #     permalink: true # 固定标题位置为当前位置
   - pymdownx.highlight: # 代码块高亮
       anchor_linenums: true
       linenums: true # 显示行号
@@ -157,16 +160,15 @@ extra_javascript:
   - javascripts/cipai-nav.js
   - javascripts/cipai-search.js
   - javascripts/cipai-init.js
+  - javascripts/academic-collapsible.js
 
 extra_css:
-  - stylesheets/extra.css # 自定义CSS
+  - stylesheets/extra.css # 自定义CSS（模块化样式入口）
   - https://cdn.jsdelivr.net/npm/hanazono-mincho@1.0.0/hanazono.css # 花园明朝字体
-  # - stylesheets/link.css #友链配置
-  # - stylesheets/customize.css # 搜索圆角优化
-  # - https://cdn.staticfile.org/font-awesome/4.7.0/css/font-awesome.css # font-awesome表情支持
-  # - https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/style.css #字体
-  # - stylesheets/scroll-progress.css
-  # - stylesheets/pdf-viewer.css
+
+# 主题覆写文件只给 MkDocs 读取，不需要作为页面发布
+exclude_docs: |
+  overrides/
 
 validation:
   nav:

@@ -35,4 +35,4 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 </script>
-原文: [伯夷列传](../1-史记/../../1-史记/61-伯夷列传第一.md)
+原文: [伯夷列传](../../../1-史记/61-伯夷列传第一.md)

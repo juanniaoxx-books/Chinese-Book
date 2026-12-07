@@ -38,6 +38,6 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
-三家注见: [五帝本纪原文(三家注)](../../1-史记/1-五帝本纪.md) 
+三家注见: [五帝本纪原文(三家注)](../../../1-史记/1-五帝本纪第一.md) 
 
 

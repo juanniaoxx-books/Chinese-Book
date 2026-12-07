@@ -1,35 +1,13 @@
-# Copyright (c) 2016-2024 Martin Donath <martin.donath@squidfunk.com>
+# MkDocs 站点构建依赖（本地与 GitHub Actions 共用）
+#
+# 本地安装：
+#   python3 -m venv .venv
+#   source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# 说明：mkdocs-material 已包含主题、搜索插件以及 pymdown-extensions，
+# 无需再单独列出。新增 MkDocs 插件时，请同时更新 requirements.txt
+# 与 mkdocs.yml 的 plugins 配置。
 
-# Permission is hereby granted, free of charge, to any person obtaining a copy
-# of this software and associated documentation files (the "Software"), to
-# deal in the Software without restriction, including without limitation the
-# rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
-# sell copies of the Software, and to permit persons to whom the Software is
-# furnished to do so, subject to the following conditions:
-
-# The above copyright notice and this permission notice shall be included in
-# all copies or substantial portions of the Software.
-
-# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-# FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
-# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
-# FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
-# IN THE SOFTWARE.
-
-# Requirements for core
-jinja2~=3.0
-markdown~=3.2
-mkdocs~=1.5.3
-mkdocs-material-extensions~=1.3
-pygments~=2.16
-pymdown-extensions~=10.2
-
-# Requirements for plugins
-babel~=2.10
-colorama~=0.4
-paginate~=0.5
-regex>=2022.4
-requests~=2.26
-mkdocs-markdownextradata-plugin
+mkdocs~=1.6
+mkdocs-material~=9.6

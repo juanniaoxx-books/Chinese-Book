@@ -1,0 +1,290 @@
+/* ========================================
+   文史哲·典雅学术风格 - 可折叠书籍目录
+   配色：古籍靛蓝、竹简米白、朱砂批注红
+   ======================================== */
+
+:root {
+    /* 主色调 - 古籍靛蓝/墨色系 */
+    --academic-deep: #1a2a3a;
+    --academic-primary: #2c3e4e;
+    --academic-secondary: #4a627a;
+    --academic-muted: #7a8e9e;
+    
+    /* 背景色 - 旧纸/竹简色系 */
+    --bg-paper: #faf6ed;
+    --bg-paper-light: #fef9ef;
+    --bg-paper-dark: #ede5d5;
+    --bg-card: #ffffff;
+    
+    /* 点缀色 - 朱砂红、印章红 */
+    --accent-cinnabar: #c23b22;
+    --accent-seal: #b83a1e;
+    --accent-gold: #c9a03d;
+    
+    /* 功能色 */
+    --text-main: #2c3e4e;
+    --text-secondary: #5a6e7c;
+    --text-muted: #8b9aad;
+    --border-light: #e2dcd0;
+    --border-medium: #d4cbbc;
+    
+    /* 状态色 */
+    --complete-bg: #e8f3ed;
+    --complete-text: #2d6a4f;
+    --incomplete-bg: #fef0ef;
+    --incomplete-text: #c23b22;
+    
+    /* 字体 */
+    --font-serif: 'Georgia', '宋体', 'Times New Roman', 'Songti SC', serif;
+    --font-sans: 'Inter', -apple-system, 'Segoe UI', 'Roboto', sans-serif;
+    
+    /* 过渡 */
+    --transition: 0.25s ease;
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    
+    /* 阴影 */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.06);
+    --shadow-hover: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* 基础样式 */
+.academic-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--bg-paper);
+    font-family: var(--font-sans);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* ===== 可折叠卡片 ===== */
+.collapsible {
+    margin: 1.25rem 0;
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: all var(--transition);
+    box-shadow: var(--shadow-sm);
+}
+
+.collapsible:hover {
+    border-color: var(--border-medium);
+    box-shadow: var(--shadow-hover);
+}
+
+/* 头部 - 时期/分类标题 */
+.collapsible-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.875rem 1.5rem;
+    background: var(--bg-paper-dark);
+    border-bottom: 1px solid var(--border-light);
+    cursor: pointer;
+    user-select: none;
+    transition: background var(--transition);
+}
+
+.collapsible-header:hover {
+    background: var(--bg-paper);
+}
+
+.period-title {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.period-name {
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--academic-deep);
+    letter-spacing: 1px;
+}
+
+.period-name .icon {
+    color: var(--accent-cinnabar);
+    margin-right: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.period-count {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    font-weight: 400;
+    background: rgba(0, 0, 0, 0.04);
+    padding: 0.2rem 0.5rem;
+    border-radius: 20px;
+}
+
+/* 折叠/展开按钮 */
+.collapsible-toggle {
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid var(--border-light);
+    color: var(--academic-secondary);
+    padding: 0.25rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-family: var(--font-sans);
+    transition: all var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+.collapsible-toggle:hover {
+    background: var(--bg-paper);
+    border-color: var(--academic-muted);
+    color: var(--academic-deep);
+}
+
+.toggle-icon {
+    transition: transform var(--transition);
+    font-size: 0.7rem;
+}
+
+.collapsible-toggle.collapsed .toggle-icon {
+    transform: rotate(-90deg);
+}
+
+/* 内容区域 */
+.collapsible-content {
+    transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+
+.collapsible-content.collapsed {
+    max-height: 0 !important;
+}
+
+/* 书条目 */
+.collapsible-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.7rem 1.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.04);
+    transition: background var(--transition);
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    gap: 1rem;
+}
+
+.collapsible-item:last-child {
+    border-bottom: none;
+}
+
+.collapsible-item:hover {
+    background: rgba(0, 0, 0, 0.02);
+    color: var(--text-main);
+}
+
+/* 左侧信息 */
+.item-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    flex: 1;
+    min-width: 0;
+}
+
+.item-icon {
+    color: var(--accent-cinnabar);
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+.item-title {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.item-author {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-left: 0.5rem;
+    font-weight: normal;
+}
+
+/* 右侧信息 */
+.item-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-shrink: 0;
+}
+
+.item-dynasty {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    font-family: var(--font-sans);
+}
+
+/* 状态徽章 */
+.item-badge {
+    font-size: 0.65rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 30px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+}
+
+/* 已读 - 竹简绿 */
+.badge-read {
+    background: var(--complete-bg);
+    color: var(--complete-text);
+    border: 1px solid rgba(45, 106, 79, 0.2);
+}
+
+/* 未读 - 朱砂红 */
+.badge-unread {
+    background: var(--incomplete-bg);
+    color: var(--incomplete-text);
+    border: 1px solid rgba(194, 59, 34, 0.2);
+}
+
+/* 在读书 - 金 */
+.badge-reading {
+    background: #fef6e6;
+    color: var(--accent-gold);
+    border: 1px solid rgba(201, 160, 61, 0.25);
+}
+
+/* 可选/推荐 - 浅灰 */
+.badge-optional {
+    background: #f0eeea;
+    color: var(--academic-muted);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* 响应式 */
+@media (max-width: 640px) {
+    .collapsible-header {
+        padding: 0.7rem 1rem;
+    }
+    .period-name {
+        font-size: 0.95rem;
+    }
+    .collapsible-item {
+        padding: 0.6rem 1rem;
+        flex-wrap: wrap;
+    }
+    .item-meta {
+        margin-left: 1.5rem;
+    }
+    .item-author {
+        display: none;
+    }
+}

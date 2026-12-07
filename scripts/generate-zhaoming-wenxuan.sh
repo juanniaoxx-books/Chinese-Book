@@ -1,7 +1,11 @@
 #!/bin/bash
 
-# 昭明文选批量生成脚本
-# 使用方法：bash generate.sh
+# 昭明文选批量生成脚本（按编号 + 篇名创建空的章节 Markdown 骨架）
+# 使用方法：在仓库根目录执行 bash scripts/generate-zhaoming-wenxuan.sh
+# 注意：会覆盖 docs/昭明文选/ 下同名的章节文件，请先确认无需保留原有正文。
+
+# 切换到目标内容目录，保证生成的文件落在 docs/昭明文选/ 下
+cd "$(dirname "$0")/../docs/昭明文选" || exit 1
 
 # 数据：id 和 title 的对应关系
 declare -A titles=(

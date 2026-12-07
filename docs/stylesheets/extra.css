@@ -27,6 +27,8 @@ Weary Bird - 文史哲主题样式
 @import url("components/cipai-nav.css");
 @import url("components/cipai-search.css");
 
+@import url("components/academic-collapsible.css");
+
 /* 4. 响应式与打印 */
 @import url("utils/responsive.css");
 @import url("utils/print.css");

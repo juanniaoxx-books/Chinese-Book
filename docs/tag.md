@@ -27,6 +27,7 @@ hide:
 <!-- material/tags { include: ["史记-本纪"] } -->
 <!-- material/tags { include: ["史记-列传"] } -->
 <!-- material/tags { include: ["汉书-列传"] } -->
+<!-- material/tags { include: ["后汉书-列传"] } -->
 <!-- material/tags { include: ["三国志-魏书"] } -->
 <!-- material/tags { include: ["三国志-蜀书"] } -->
 <!-- material/tags { include: ["三国志-吴书"] } -->
@@ -252,4 +253,6 @@ hide:
 <!-- material/tags { include: ["全宋词"] } -->
 
 
+## 子部
 
+<!-- material/tags { include: ["诸子百家"] } -->
